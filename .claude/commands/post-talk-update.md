@@ -26,7 +26,30 @@ lowercase Spanish topic phrases derived from the `title` and `abstract` — matc
 of the other files in `src/data/sessions/` (e.g. `"machine learning"`, `"ciencia abierta"`,
 `"LLMs"`, `"bioinformática"`). Edit only that field.
 
-## Step 3 — Visual verification
+## Step 3 — Prefill the next speaker (optional, best effort)
+
+Planning issues live in `charlas-rse-espanol/charlas-automation`. Talks that have a date are
+titled `<Mes> <AAAA>: <Nombre> (<afiliación/tema>)`, e.g. `Diciembre 2026: Carla … (SEH2BIO)`.
+
+```bash
+gh issue list -R charlas-rse-espanol/charlas-automation --state open --limit 100 --json number,title,url
+```
+
+Pick the issue for the earliest month after the session just archived. If none matches, or
+`gh` fails, skip this step and say so in the report. Otherwise run `gh issue view <n> -R …
+--json title,body,comments` and fill `src/data/next-speaker.json`, keeping its `$schema` line:
+
+- `name` comes from the issue title.
+- `affiliation` comes from the title's parenthetical or the body. Use a markdown link if the
+  issue gives a URL.
+- `date` is ISO `YYYY-MM-DD`, taken from the body or comments (e.g. "Mando placeholder para el 14").
+  Talks are usually on Mondays.
+- Add `title`, `abstract`, `bio`, `time`, `location` or `calendarLink` only if the issue
+  actually contains them. Never invent content.
+
+Note in the report anything uncertain, e.g. a placeholder date the speaker hasn't confirmed.
+
+## Step 4 — Visual verification
 
 1. Open the two files the user needs to review: `code src/data/next-speaker.json src/data/sessions/YYYYMMDD.json`
 2. Start the dev server in the background: `npm run dev` (run_in_background: true)
@@ -36,8 +59,9 @@ of the other files in `src/data/sessions/` (e.g. `"machine learning"`, `"ciencia
 - The branch name and the session file that was written.
 - The `skills` tags you chose.
 - Whether a slides button was added.
+- The next-speaker issue used (link) and the fields prefilled, or why that step was skipped.
 - `http://localhost:4321`
 - Next steps for the user:
   - [ ] Review the `skills` tags — edit if needed
-  - [ ] Fill in `src/data/next-speaker.json` with the next speaker
+  - [ ] Review/complete `src/data/next-speaker.json` (confirm the date, add title/abstract/bio when available)
   - [ ] Commit, push the branch, and open a PR against `main` (never push to `main`)
