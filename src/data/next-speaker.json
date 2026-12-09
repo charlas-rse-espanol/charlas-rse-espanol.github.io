@@ -1,6 +1,12 @@
 {
   "$schema": "./next-speaker.schema.json",
   "name": "Carla Luciana Padilla Franzotti",
-  "affiliation": "[SEH2BIO](https://seh2bioinfo.netlify.app/)",
-  "date": "2026-12-14"
+  "affiliation": "Departamento de Ciencia y Tecnología, Universidad Nacional de Quilmes (UNQ) - CONICET, Argentina",
+  "date": "2026-12-14",
+  "title": "Bioinformática en español: ampliando la ciencia abierta, diversa y colaborativa a través del SEH2Bioinfo",
+  "abstract": "¿Alguna vez dejaste de hacer una pregunta, presentar tu investigación o abrir un issue por inseguridad con tu inglés? A partir de una experiencia personal, recorreré la historia de SEH2Bioinfo, una comunidad que desde 2022 reúne a estudiantes y profesionales hispanohablantes de bioinformática y biología computacional de distintas partes del mundo. Compartiré los desafíos y aprendizajes de poner en marcha y sostener una comunidad voluntaria y a distancia: cómo investigar antes de actuar, diseñar espacios de participación más accesibles, coordinar equipos sin jerarquías, dar continuidad al proyecto incorporando nuevas generaciones y evaluar el impacto de nuestras decisiones. Con datos de más de 1500 respuestas a las encuestas de nuestras dos ediciones del simposio, en las que el 67,6% dijo haber evitado presentar su trabajo por inseguridad con el idioma, exploraremos cómo el idioma condiciona quién participa y quién logra hacerse visible en ciencia. Porque cada vez que diseñamos una comunidad, también decidimos quién queda adentro y quién afuera. ",
+  "bio": "Carla Luciana Padilla Franzotti es biotecnóloga y se encuentra en la etapa final de su doctorado en Ciencia y Tecnología en la Universidad Nacional de Quilmes (Argentina), con una beca de CONICET. Su investigación aborda las interacciones proteína-proteína mediadas por motivos lineales y regiones intrínsecamente desordenadas. Complementó su formación doctoral con estancias de investigación en Italia, Alemania y, más recientemente, en el European Bioinformatics Institute (EMBL-EBI), en el Reino Unido. Participa activamente en iniciativas de construcción de comunidades científicas: es cofundadora de SEH2Bioinfo, una comunidad internacional de bioinformática en español, y forma parte del comité de promoción global del ISCB Student Council, desde donde contribuye a conectar y fortalecer comunidades de estudiantes y jóvenes investigadores en bioinformática a nivel global. ",
+  "time": "4pm UK time",
+  "location": "Online and in-person at [Mae Jemison Meeting Room, The Alan Turing Institute, British Library, 96 Euston Rd., London NW1 2DB](https://maps.app.goo.gl/qTqLBEaAYkA36Xqx5)",
+  "calendarLink": "https://drive.usercontent.google.com/u/0/uc?id=1s6GCfSeBC-bE0fPgCpTpfVf1hynmPj4E&export=download"
 }
