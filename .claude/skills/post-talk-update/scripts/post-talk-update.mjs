@@ -3,6 +3,7 @@
  * Post-talk update: archive the delivered talk and clear the next-speaker slot.
  *
  *   npm run post-talk -- [slides-url] [--no-branch] [--force]
+ *   node .claude/skills/post-talk-update/scripts/post-talk-update.mjs [slides-url] [--no-branch] [--force]
  *
  * Moves src/data/next-speaker.json into src/data/sessions/YYYYMMDD.json,
  * dropping the fields that only make sense before the talk (time, location,

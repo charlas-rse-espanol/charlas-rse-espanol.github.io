@@ -21,7 +21,7 @@ This is the website for **Charlas RSE en español**, a monthly tech talk series 
 npm run dev       # Start development server at http://localhost:4321
 npm run build     # Build for production
 npm run preview   # Preview production build
-npm run post-talk # Archive the delivered talk (see "Working with Speaker Content")
+npm run post-talk # Alias for the skill's archiving script (see "Working with Speaker Content")
 ```
 
 ## Architecture
@@ -82,14 +82,15 @@ Edit `src/data/next-speaker.json`. Three shapes are supported (see `src/next-spe
 
 ### After a talk has been delivered
 
-```bash
-npm run post-talk -- [slides-url]     # add --no-branch to stay on the current branch
-```
+The user runs the `/post-talk-update` skill (`.claude/skills/post-talk-update/`). It only runs
+when the user types the command. It archives the session with its own
+`scripts/post-talk-update.mjs`, fills in the `skills` tags, prefills the next speaker from
+the planning issue, and opens a draft PR.
 
-This archives `next-speaker.json` into `src/data/sessions/YYYYMMDD.json` (dropping `time`,
-`location` and `calendarLink`), appends a "View slides" button if a URL was given, resets
-`next-speaker.json`, and creates a `post-talk-update-YYYYMMDD` branch. Afterwards, fill in
-the session's `skills` tags by hand and add the next speaker.
+The archiving script drops `time`, `location` and `calendarLink`, appends a "View slides"
+button if a URL was given, resets `next-speaker.json`, and creates a
+`post-talk-update-YYYYMMDD` branch. `npm run post-talk -- [slides-url]` is kept as an alias
+for people without Claude Code.
 
 ### Content Guidelines
 
