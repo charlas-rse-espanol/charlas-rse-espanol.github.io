@@ -10,5 +10,11 @@
     "cognición",
     "aplicaciones móviles",
     "open source"
+  ],
+  "linkButtons": [
+    {
+      "href": "https://drive.google.com/file/d/1PCLNkhkIB9NPPcalQjgBFaNfEYbcWfek/view?usp=sharing",
+      "label": "View slides"
+    }
   ]
 }
