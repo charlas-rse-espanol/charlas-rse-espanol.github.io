@@ -3,6 +3,19 @@ name: post-talk-update
 description: Archive the current next speaker into the past sessions and set up the next-speaker slot.
 argument-hint: "[slides-url]"
 disable-model-invocation: true
+allowed-tools:
+  - Bash(node .claude/skills/post-talk-update/scripts/post-talk-update.mjs)
+  - Bash(node .claude/skills/post-talk-update/scripts/post-talk-update.mjs *)
+  - Bash(node .claude/skills/post-talk-update/scripts/find-next-speaker-issue.mjs *)
+  - Bash(git status *)
+  - Bash(git branch *)
+  - Bash(git add src/data/*)
+  - Bash(git commit *)
+  - Bash(git push -u origin post-talk-update-*)
+  - Bash(gh pr create --draft *)
+  - Bash(code src/data/*)
+  - Bash(npm run dev)
+  - Edit(src/data/**)
 ---
 
 # Post-talk update workflow
