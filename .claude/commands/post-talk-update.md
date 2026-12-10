@@ -1,5 +1,7 @@
 ---
 description: Archive the current next speaker into the past sessions and set up the next-speaker slot.
+argument-hint: "[slides-url]"
+disable-model-invocation: true
 ---
 
 # Post-talk update workflow
@@ -29,7 +31,7 @@ of the other files in `src/data/sessions/` (e.g. `"machine learning"`, `"ciencia
 ## Step 3 — Prefill the next speaker (optional, best effort)
 
 Planning issues live in `charlas-rse-espanol/charlas-automation`. Talks that have a date are
-titled `<Mes> <AAAA>: <Nombre> (<afiliación/tema>)`, e.g. `Diciembre 2026: Carla … (SEH2BIO)`.
+titled `<Mes> <AAAA>: <Nombre> (<afiliación/tema>)`, e.g. `Diciembre 2026: Carla … (SEH2Bioinfo)`.
 
 ```bash
 gh issue list -R charlas-rse-espanol/charlas-automation --state open --limit 100 --json number,title,url
@@ -49,12 +51,7 @@ Pick the issue for the earliest month after the session just archived. If none m
 
 Note in the report anything uncertain, e.g. a placeholder date the speaker hasn't confirmed.
 
-## Step 4 — Visual verification
-
-1. Open the two files the user needs to review: `code src/data/next-speaker.json src/data/sessions/YYYYMMDD.json`
-2. Start the dev server in the background: `npm run dev` (run_in_background: true)
-
-## Step 5 — Commit, push and open a draft PR
+## Step 4 — Commit, push and open a draft PR
 
 Make sure you are on the `post-talk-update-YYYYMMDD` branch, never `main`. Stage only the content
 files: the new session file and `src/data/next-speaker.json`. Don't use `git add -A`.
@@ -71,8 +68,16 @@ added, and the next speaker that was prefilled, with a link to its planning issu
 the user still needs to check, e.g. an unconfirmed date. The PR stays a draft so the user can
 review it before marking it ready.
 
+## Step 5 — Visual verification
+
+1. Open the two files the user needs to review: `code src/data/next-speaker.json src/data/sessions/YYYYMMDD.json`
+2. Start the dev server in the background: `npm run dev` (run_in_background: true)
+
 ## Final report
 
+Two clear sections for the two pieces of work: (1) archiving the old next speaker, and (2) updating the next speaker with whatever information is available.
+
+Some information to include:
 - The branch name and the session file that was written.
 - The `skills` tags you chose.
 - Whether a slides button was added.
