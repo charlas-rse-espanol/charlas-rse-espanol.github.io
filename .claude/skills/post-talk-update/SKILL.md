@@ -1,4 +1,5 @@
 ---
+name: post-talk-update
 description: Archive the current next speaker into the past sessions and set up the next-speaker slot.
 argument-hint: "[slides-url]"
 disable-model-invocation: true
