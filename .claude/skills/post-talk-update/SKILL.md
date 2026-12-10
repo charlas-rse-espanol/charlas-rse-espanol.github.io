@@ -13,7 +13,7 @@ tags, reading the planning issue to prefill the next speaker, and writing the PR
 ## Step 1 — Run the script
 
 ```bash
-npm run post-talk -- $ARGUMENTS
+node .claude/skills/post-talk-update/scripts/post-talk-update.mjs $ARGUMENTS
 ```
 
 `$ARGUMENTS`, if non-empty, is the slides URL (it becomes a "View slides" button). Pass

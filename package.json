@@ -7,7 +7,7 @@
     "build": "astro build",
     "preview": "astro preview",
     "astro": "astro",
-    "post-talk": "node scripts/post-talk-update.mjs"
+    "post-talk": "node .claude/skills/post-talk-update/scripts/post-talk-update.mjs"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.2.1",
