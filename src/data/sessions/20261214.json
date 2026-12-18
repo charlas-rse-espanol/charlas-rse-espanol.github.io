@@ -9,5 +9,11 @@
     "bioinformática",
     "comunidades",
     "hispanohablantes"
+  ],
+  "linkButtons": [
+    {
+      "href": "https://cpadillafranzotti.github.io/files/bioinformatica-en-espanol-seh2bioinfo.html",
+      "label": "View slides"
+    }
   ]
 }
